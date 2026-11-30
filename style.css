@@ -1,0 +1,26 @@
+body{
+    background-color: antiquewhite;
+    color: black;
+}
+.card{
+    text-align: center;
+    width: 350px;
+    margin: 30px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px gray;
+    background-color: color-mix(in hwb shorter hue, color percentage, color percentage);
+}
+.imgset{
+    width: 350px;
+    object-fit: cover;
+}
+button{
+    background-color: brown;
+    color: black;
+}
+button:hover{
+    background-color: burlywood;
+    color: chartreuse;
+
+}
